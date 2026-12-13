@@ -42,4 +42,4 @@ Gợi ý dùng: OpenSEO cho dịch vụ SEO và web khách, nối MCP vào Claud
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/11-tu-host-5-phan-he.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 11 · Tự host 5 phân hệ" trên Drive. Công cụ tự host mới thì thêm vào bảng ở cả skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/11-tu-host-5-phan-he.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 11 · Tự host 5 phân hệ" trên Drive. Công cụ tự host mới thì thêm vào bảng của skill và file `kien-thuc/` trong repo GitHub, theo `sao-home/docs/cap-nhat-skill.md`.

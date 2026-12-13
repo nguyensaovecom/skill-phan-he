@@ -39,4 +39,4 @@ Cách dùng: tạo một bản sao của repo `donchitos/claude-code-game-studio
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/09-phan-he-lam-game.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 09 · Phân hệ làm game" trên Drive. Cập nhật kiến thức mới cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/09-phan-he-lam-game.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 09 · Phân hệ làm game" trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

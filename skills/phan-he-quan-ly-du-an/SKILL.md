@@ -44,4 +44,4 @@ Có đủ REST, MCP để Claude đọc và sửa việc, CLI, webhook theo `ket
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/04-phan-he-quan-ly-du-an.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 04 · Phân hệ quản lý dự án" trong thư mục Drive "Kho kiến thức hệ thống". Cập nhật kiến thức mới cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/04-phan-he-quan-ly-du-an.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 04 · Phân hệ quản lý dự án" trong thư mục Drive "Kho kiến thức hệ thống". Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

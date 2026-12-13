@@ -60,4 +60,4 @@ Luật riêng:
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/06-phan-he-gia-su-socratic.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 06 · Phân hệ gia sư Socratic" trên Drive. Cập nhật kiến thức mới cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/06-phan-he-gia-su-socratic.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 06 · Phân hệ gia sư Socratic" trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

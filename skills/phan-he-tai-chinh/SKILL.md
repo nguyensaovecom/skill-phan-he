@@ -54,4 +54,4 @@ Các nhà cung cấp của Sure như Plaid, SimpleFIN không phủ ngân hàng V
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/07-phan-he-tai-chinh.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 07 · Phân hệ tài chính" trên Drive. Cập nhật kiến thức mới cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/07-phan-he-tai-chinh.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 07 · Phân hệ tài chính" trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

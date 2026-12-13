@@ -42,4 +42,4 @@ MIT, Docker, Python FastAPI với PostgreSQL và Redis, React. Mọi lượt sin
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/10-phan-he-studio-video.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 10 · Phân hệ studio video" trên Drive. Cập nhật kiến thức mới cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/10-phan-he-studio-video.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 10 · Phân hệ studio video" trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

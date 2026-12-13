@@ -45,4 +45,4 @@ Gồm: phạm vi việc; quy trình từng bước; cây quyết định cho tì
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/08-chung-cat-nang-luc.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 08 · Chưng cất năng lực" trên Drive. Cập nhật kiến thức mới cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/08-chung-cat-nang-luc.md` trong repo `nguyensaovecom/skill-phan-he`; không được thì tìm Google Doc "Build app 08 · Chưng cất năng lực" trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

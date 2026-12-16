@@ -5,7 +5,7 @@ description: "Tự host các công cụ mã nguồn mở thay dịch vụ trả 
 
 # Tự host phân hệ
 
-Phân hệ của hệ chuyên môn Build app. Luôn gọi `kiem-tra-repo` trước khi cài; khi nối vào app thì chạy cùng bộ ba skill lõi và `ket-noi-mcp-cli-api`.
+Phân hệ của hệ chuyên môn Build app. Luôn gọi `kiem-tra-repo` trước khi cài; khi nối vào app thì chạy cùng bộ 5 skill lõi và `ket-noi-mcp-cli-api`.
 
 ## Luật đánh giá trước khi khuyên
 

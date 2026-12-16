@@ -1,6 +1,6 @@
 ---
 name: "phan-he-studio-video"
-description: "Dựng phân hệ tạo video AI trong app của Sao theo quy trình sản xuất chia giai đoạn của PRINTFILM: ý tưởng, lời, phân cảnh, ảnh, video hoặc ảnh tĩnh có lồng tiếng, ghép, có kho tài sản nhân vật và định tuyến model. Dùng khi Sao nói phân hệ video, studio video, app làm video, phim hoạt hình AI, video ngắn AI, phân cảnh, PRINTFILM. Luôn nạp cùng bộ ba skill lõi."
+description: "Dựng phân hệ tạo video AI trong app của Sao theo quy trình sản xuất chia giai đoạn của PRINTFILM: ý tưởng, lời, phân cảnh, ảnh, video hoặc ảnh tĩnh có lồng tiếng, ghép, có kho tài sản nhân vật và định tuyến model. Dùng khi Sao nói phân hệ video, studio video, app làm video, phim hoạt hình AI, video ngắn AI, phân cảnh, PRINTFILM. Luôn nạp cùng bộ 5 skill lõi."
 ---
 
 # Phân hệ studio video AI

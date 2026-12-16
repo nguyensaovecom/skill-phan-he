@@ -5,7 +5,7 @@ description: "Gia sư Socratic dạy tới thành thạo bằng câu hỏi, và 
 
 # Gia sư Socratic và phân hệ đào tạo
 
-Phương pháp dựa trên skill `socratic-tutor` của Jane Street, giấy phép MIT. Skill có hai chế độ: dạy trực tiếp trong cuộc trò chuyện, và dựng phân hệ gia sư trong app. Chế độ dựng app luôn chạy cùng bộ ba skill lõi.
+Phương pháp dựa trên skill `socratic-tutor` của Jane Street, giấy phép MIT. Skill có hai chế độ: dạy trực tiếp trong cuộc trò chuyện, và dựng phân hệ gia sư trong app. Chế độ dựng app luôn chạy cùng bộ 5 skill lõi.
 
 ## Chế độ 1: dạy trực tiếp
 

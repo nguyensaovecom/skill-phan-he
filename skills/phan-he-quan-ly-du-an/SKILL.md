@@ -1,6 +1,6 @@
 ---
 name: "phan-he-quan-ly-du-an"
-description: "Dựng hoặc tự host phân hệ quản lý dự án và theo dõi việc kiểu Linear, Jira, Trello, Plane, có agent AI làm thành viên được giao việc. Dùng khi Sao nói quản lý dự án, quản lý task, ticket, issue, kanban, sprint, chu kỳ, giao việc cho agent, It's a Plan, itsaplan. Luôn nạp cùng bộ ba skill lõi và ket-noi-mcp-cli-api."
+description: "Dựng hoặc tự host phân hệ quản lý dự án và theo dõi việc kiểu Linear, Jira, Trello, Plane, có agent AI làm thành viên được giao việc. Dùng khi Sao nói quản lý dự án, quản lý task, ticket, issue, kanban, sprint, chu kỳ, giao việc cho agent, It's a Plan, itsaplan. Luôn nạp cùng bộ 5 skill lõi và ket-noi-mcp-cli-api."
 ---
 
 # Phân hệ quản lý dự án có agent làm thành viên

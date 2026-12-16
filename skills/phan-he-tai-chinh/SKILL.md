@@ -1,6 +1,6 @@
 ---
 name: "phan-he-tai-chinh"
-description: "Dựng phân hệ tài chính trong app của Sao: quản trị dòng tiền, tài sản ròng, chi tiêu, ngân sách, danh mục đầu tư, đối soát ngân hàng, app trading, hoặc tự host Sure. Dùng khi Sao nói tài chính, quản trị tài chính, dòng tiền, thu chi, ngân sách, công nợ, đối soát, sổ quỹ, trading, đầu tư, Sure, Maybe Finance. Luôn nạp cùng bộ ba skill lõi."
+description: "Dựng phân hệ tài chính trong app của Sao: quản trị dòng tiền, tài sản ròng, chi tiêu, ngân sách, danh mục đầu tư, đối soát ngân hàng, app trading, hoặc tự host Sure. Dùng khi Sao nói tài chính, quản trị tài chính, dòng tiền, thu chi, ngân sách, công nợ, đối soát, sổ quỹ, trading, đầu tư, Sure, Maybe Finance. Luôn nạp cùng bộ 5 skill lõi."
 ---
 
 # Phân hệ tài chính

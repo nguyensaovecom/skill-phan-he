@@ -5,7 +5,7 @@ description: "Chưng cất năng lực công việc của một người giỏi 
 
 # Chưng cất năng lực
 
-Học từ Distilly, thêm luật đồng ý và giới hạn phạm vi. Khi dựng thành phân hệ trong app, chạy cùng bộ ba skill lõi.
+Học từ Distilly, thêm luật đồng ý và giới hạn phạm vi. Khi dựng thành phân hệ trong app, chạy cùng bộ 5 skill lõi.
 
 ## Luật bắt buộc, kiểm trước khi làm
 

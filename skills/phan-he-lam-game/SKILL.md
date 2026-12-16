@@ -1,6 +1,6 @@
 ---
 name: "phan-he-lam-game"
-description: "Làm game và minigame bằng Claude Code theo mẫu Claude Code Game Studios: từ một câu ý tưởng tới game trình duyệt chạy được, hoặc chế độ studio nhiều agent cho dự án lớn. Dùng khi Sao nói làm game, minigame, game sự kiện, vòng quay, game đào tạo, game studio, Godot, Unity, Unreal. Luôn nạp cùng bộ ba skill lõi."
+description: "Làm game và minigame bằng Claude Code theo mẫu Claude Code Game Studios: từ một câu ý tưởng tới game trình duyệt chạy được, hoặc chế độ studio nhiều agent cho dự án lớn. Dùng khi Sao nói làm game, minigame, game sự kiện, vòng quay, game đào tạo, game studio, Godot, Unity, Unreal. Luôn nạp cùng bộ 5 skill lõi."
 ---
 
 # Phân hệ làm game
